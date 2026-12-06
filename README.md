@@ -1,1 +1,1 @@
-13-week Mandarin course, constructive alignment v3. Upload all seven files to the repository root. Existing progress storage key is retained. Video tasks use external official resources. Linguistic and device QA remains open.
+13-week Mandarin course. Linguistic editorial pass 2. Upload all seven files to repository root. Existing progress storage retained. Contextual and device QA remain open.
