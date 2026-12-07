@@ -17,4 +17,4 @@ Version 2.2 Daily Listening & Shadowing. 204 passages; existing progress keys un
 
 Guide updated for 2.0-2.2, including research-informed pedagogy and daily listening instructions.
 
-Version 2.2.1: separate lesson areas, one recommended listening passage on core listening screens. Existing data and progress keys unchanged.
+Version 2.3: separate lesson areas, one recommended listening passage on core listening screens. Existing data and progress keys unchanged.
