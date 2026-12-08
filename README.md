@@ -18,3 +18,7 @@ Version 2.2 Daily Listening & Shadowing. 204 passages; existing progress keys un
 Guide updated for 2.0-2.2, including research-informed pedagogy and daily listening instructions.
 
 Version 2.3: separate lesson areas, one recommended listening passage on core listening screens. Existing data and progress keys unchanged.
+
+Version 2.3.1: replaced the app icons, added explicit Apple touch and browser icon links, and updated the visible version and service worker cache. No learning content, activity logic or progress keys changed. Existing home-screen installations may need to be removed and added again to show the new icon. Export progress before reinstalling.
+
+Version 2.3.2 (8 December 2026): fixed flashcard direction selection by moving the inline assignment to a dedicated state handler, avoiding the DOM dir property collision. English, Mandarin (pinyin), and audio-first review keep their selected direction when started. Changing direction clears the current review and practice game. Existing progress keys, review-key generation, course content and icons are unchanged. The cache version is updated.
