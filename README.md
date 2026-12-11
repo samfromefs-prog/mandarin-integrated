@@ -22,3 +22,17 @@ Version 2.3: separate lesson areas, one recommended listening passage on core li
 Version 2.3.1: replaced the app icons, added explicit Apple touch and browser icon links, and updated the visible version and service worker cache. No learning content, activity logic or progress keys changed. Existing home-screen installations may need to be removed and added again to show the new icon. Export progress before reinstalling.
 
 Version 2.3.2 (8 December 2026): fixed flashcard direction selection by moving the inline assignment to a dedicated state handler, avoiding the DOM dir property collision. English, Mandarin (pinyin), and audio-first review keep their selected direction when started. Changing direction clears the current review and practice game. Existing progress keys, review-key generation, course content and icons are unchanged. The cache version is updated.
+
+Version 2.4: Achievements tab with 39 weekly can-dos, completed daily outcomes, direction-specific recall inventory, status filters and charts. Existing progress schema and review keys unchanged. Exact formula text grouped; optional language toggle. Self-assessment, not certified mastery.
+
+Version 2.5 (11 December 2026): consolidated documentation maintenance, lesson-specific can-do coverage, separate untested language, timestamped recall evidence, daily historical snapshots, targeted review, weekly teacher summary/export and formative quiz summary. Existing course content and review keys retained. See CHANGELOG.md. Historical snapshots begin on first successful load; no reconstructed past data. New backup fields are optional for older backups. Browser and iPhone validation pending; simulated DOM logic tests passed.
+
+
+## v2.6 release candidate
+See CHANGELOG.md. Export progress before updating. No cloud sync. Keep the frozen registry; when correcting language, explicitly retain the existing ID for its new signature. Do not regenerate IDs.
+
+## v2.6.1
+Maintenance release; same progress and analytics schema as v2.6. See CHANGELOG.md.
+
+## v2.7 — 11 December 2026
+Optional fresh combinations and personalised Sentence Lab sets; no syllabus changes. Achievements remains central to motivation and progress; 30-minute core plus optional extension. Pinyin-first, teacher sessions outside the app, local storage. Export existing progress first; upload extracted files to same repository and verify footer v2.7. Existing backup format unchanged. Real browser/iPhone checks pending; see CHANGELOG.md.

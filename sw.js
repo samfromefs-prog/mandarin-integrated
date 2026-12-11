@@ -1,4 +1,4 @@
-const CACHE='mandarin-v2.3.2';
+const CACHE='mandarin-v2.7';
 const SHELL=['./','./index.html','./manifest.json','./icon.png','./icon512.png'];
 self.addEventListener('install',e=>e.waitUntil(caches.open(CACHE).then(c=>c.addAll(SHELL)).then(()=>self.skipWaiting())));
 self.addEventListener('activate',e=>e.waitUntil(caches.keys().then(ks=>Promise.all(ks.filter(k=>(k.startsWith('mandarin-integrated')||k.startsWith('mandarin-spiral-')||/^mandarin-v\d/.test(k))&&k!==CACHE).map(k=>caches.delete(k)))).then(()=>self.clients.claim())));
