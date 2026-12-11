@@ -41,3 +41,11 @@
 - 2.0.1 — 7 Dec: version visibility and cache management.
 - 2.0 — 7 Dec: template filters, practice and extension rendering.
 - 1.x — 6–7 Dec: initial curriculum and interactive app. Exact individual release dates not recovered.
+
+## 2.7.1 — 11 December 2026 — Interface correction
+- Restored the Mandarin-first label; Pinyin is a reading aid, not a substitute for Traditional Chinese exposure.
+- Mandarin-first flashcards now show annotated Pinyin and Traditional Chinese before reveal. English-first and audio-first show both after reveal. Abstract formula cards use existing coloured pattern tokens rather than synthetic Chinese text. Matching and multiple-choice Mandarin text use the same presentation. Existing visibility and grammar-colour preferences are respected.
+- Simplified Achievements to known/working on/untested totals for words, chunks, patterns and sentences; tap a number to browse. Includes core and optional studied/rated language by default. Short can-do summary and one words/chunks growth chart. Detailed inventory, weekly can-dos, completed lessons and advanced analytics/practice are collapsed by default; existing data and functionality retained.
+- Footer now reads Version 2.7.1; removed confusing “Optional application” wording. Cache version incremented.
+- No lesson content, master database, progress key, rating logic, ID registry, retention rules or backup schema changes. No new compulsory learning tasks.
+- Test status: interactive Chromium DOM checks using injected HTML and simulated storage; live hosted navigation blocked by browser policy. Real GitHub deployment, service worker and iPhone checks remain outstanding.

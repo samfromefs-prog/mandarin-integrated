@@ -36,3 +36,6 @@ Maintenance release; same progress and analytics schema as v2.6. See CHANGELOG.m
 
 ## v2.7 — 11 December 2026
 Optional fresh combinations and personalised Sentence Lab sets; no syllabus changes. Achievements remains central to motivation and progress; 30-minute core plus optional extension. Pinyin-first, teacher sessions outside the app, local storage. Export existing progress first; upload extracted files to same repository and verify footer v2.7. Existing backup format unchanged. Real browser/iPhone checks pending; see CHANGELOG.md.
+
+## v2.7.1 — 11 December 2026
+Interface correction, not a new learning release. Mandarin-first cards show both Pinyin and Traditional Chinese, grammar colours where available, and audio-first reveals the Mandarin transcript and meaning after attempting recall. Achievements opens with a simple inventory and can-do summary. Advanced analytics, completed lesson lists and optional practice are expandable. All prior progress records remain compatible. No curriculum changes. Footer: Version 2.7.1. Export progress before uploading the extracted files to the same repository. If either display option was previously disabled, enable Pinyin and Traditional Chinese (and Grammar colours) in Settings. See CHANGELOG.md for testing limitations.
