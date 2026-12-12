@@ -49,3 +49,10 @@
 - Footer now reads Version 2.7.1; removed confusing “Optional application” wording. Cache version incremented.
 - No lesson content, master database, progress key, rating logic, ID registry, retention rules or backup schema changes. No new compulsory learning tasks.
 - Test status: interactive Chromium DOM checks using injected HTML and simulated storage; live hosted navigation blocked by browser policy. Real GitHub deployment, service worker and iPhone checks remain outstanding.
+
+
+## v2.7.2 — 12 December 2026
+- SRS only: Again returns after up to four intervening cards (two extra attempts per card per session); if unsuccessful, due in 10 minutes. Good/Easy after Again schedules one day. Hard halves prior interval (12 hours–3 days); Good ×1.8 (minimum 1 day); Easy ×2.2 (minimum 2 days); newly assigned intervals capped at 30 days.
+- Due and lesson-launch reviews prioritise Again, Hard, other due cards, then new cards. Rating buttons show next interval.
+- Existing review records, keys, retention history, course data, flashcard presentation and Achievements preserved. Short queues may repeat immediately. Existing schedules not recalculated.
+- Footer/cache and current Guide version updated; historical release notes retained.

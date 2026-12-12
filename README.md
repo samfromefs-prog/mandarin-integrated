@@ -39,3 +39,10 @@ Optional fresh combinations and personalised Sentence Lab sets; no syllabus chan
 
 ## v2.7.1 — 11 December 2026
 Interface correction, not a new learning release. Mandarin-first cards show both Pinyin and Traditional Chinese, grammar colours where available, and audio-first reveals the Mandarin transcript and meaning after attempting recall. Achievements opens with a simple inventory and can-do summary. Advanced analytics, completed lesson lists and optional practice are expandable. All prior progress records remain compatible. No curriculum changes. Footer: Version 2.7.1. Export progress before uploading the extracted files to the same repository. If either display option was previously disabled, enable Pinyin and Traditional Chinese (and Grammar colours) in Settings. See CHANGELOG.md for testing limitations.
+
+
+## v2.7.2 — 12 December 2026
+- SRS only: Again returns after up to four intervening cards (two extra attempts per card per session); if unsuccessful, due in 10 minutes. Good/Easy after Again schedules one day. Hard halves prior interval (12 hours–3 days); Good ×1.8 (minimum 1 day); Easy ×2.2 (minimum 2 days); newly assigned intervals capped at 30 days.
+- Due and lesson-launch reviews prioritise Again, Hard, other due cards, then new cards. Rating buttons show next interval.
+- Existing review records, keys, retention history, course data, flashcard presentation and Achievements preserved. Short queues may repeat immediately. Existing schedules not recalculated.
+- Footer/cache and current Guide version updated; historical release notes retained.
